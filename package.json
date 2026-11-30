@@ -5,7 +5,8 @@
   "type": "commonjs",
   "main": "ects.js",
   "files": [
-    "ects.js"
+    "ects.js",
+    "README.md"
   ],
   "license": "MIT",
   "repository": {
