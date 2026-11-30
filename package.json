@@ -1,0 +1,17 @@
+{
+  "name": "ects-oleksii-melnychuk",
+  "version": "1.0.0",
+  "description": "ects",
+  "type": "commonjs",
+  "main": "ects.js",
+  "files": [
+    "ects.js"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MELNYCHUK-spec/ects-oleksii-melnychuk-"
+  },
+  "scripts": {
+  }
+}
